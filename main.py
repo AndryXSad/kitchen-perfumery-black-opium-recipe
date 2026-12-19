@@ -1,5 +1,8 @@
 import os
 
+# Kitchen perfumery entry: a 30.0g small-batch recipe inspired by the
+# public notes of Black Opium (coffee, vanilla, white flowers, patchouli).
+# The text below is written verbatim to entry.txt; keep it byte-identical.
 ENTRY = """Midnight Coffee (inspired by Black Opium's public notes, not its formula)
 Makes 30.0g (~35ml eau de parfum); weigh on a 0.1g scale:
 Perfumer's alcohol (96% ethanol) 24.9g
